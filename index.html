@@ -16,7 +16,7 @@
 <button type="submit" id="submit" class="primary" disabled>確認入帳</button><p id="receipt" role="status"></p><button type="button" id="close" class="primary" hidden>返回 LINE</button>
 </form><footer class="muted"><a href="#privacy">隱私及資料使用說明</a><section id="privacy"><p>此網頁供已登記的旅伴使用。登入憑證送至後端驗證，記帳資料保存於私人旅遊資料庫，不會存入公開網頁專案。共同帳本供同團旅伴查閱；正式及測試帳本分開。請勿在備註輸入敏感資料。若要查閱或更正資料，請聯絡團主。</p></section></footer></main>
 <script>
-const LIFF_ID=""; // 建立 LIFF 後填入公開的 LIFF ID
+const LIFF_ID="2013136787-RG5SX02m"; // 建立 LIFF 後填入公開的 LIFF ID
 const API="https://gnuriimjxbxdlbcyguon.supabase.co/functions/v1/hk-travel-ledger";
 const $=id=>document.getElementById(id);const cats=["餐飲","交通","門票","住宿","其他共同支出"];
 let cat="餐飲",cur="HKD",accounts=[],token="",busy=false,pending=null;
